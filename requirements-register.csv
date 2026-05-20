@@ -1,0 +1,16 @@
+Requirement ID,Requirement Description,Source,Priority (MoSCoW),Acceptance Criterion,Status,Notes
+REQ-001,Apartment must be within 45 minutes of downtown Mississauga by transit,Personal,Must Have,Transit route confirmed under 45 minutes on Google Maps before lease signed,Completed,Verified before signing
+REQ-002,In-suite laundry required,Personal,Must Have,Washer and dryer confirmed in unit listing and verified at viewing,Completed,Confirmed at viewing
+REQ-003,Dedicated workspace with natural light for remote work and studying,Personal,Must Have,Room with window and space for desk confirmed in floor plan,Completed,Second bedroom used as office
+REQ-004,Internet must be activated before move-in date,Personal,Must Have,Provider confirms activation date at least 3 days before move-in,At Risk,Activation delayed by 3 days — see ISS-002
+REQ-005,Monthly rent must not exceed $1,800 all-in,Personal,Must Have,Lease agreement total confirmed at or below $1,800 per month,Completed,Secured at $1,750
+REQ-006,Building must allow weekend move-ins,Personal,Should Have,Building management confirms weekend move-in permitted in writing,Completed,Confirmed via email
+REQ-007,Loading zone or parking space available for moving truck,Personal,Should Have,Building confirms loading zone reserved for moving truck on move day,At Risk,Elevator double-booked — see ISS-003
+REQ-008,Lease signed minimum 2 weeks before move-in date,Landlord,Must Have,Signed lease returned to landlord at least 14 days before possession date,Completed,Signed 16 days before
+REQ-009,First and last month deposit paid at lease signing,Landlord,Must Have,Bank transfer confirmed and receipt provided at signing,Completed,E-transfer sent same day
+REQ-010,Tenant insurance policy active before possession date,Landlord,Must Have,Insurance certificate provided to landlord before key handover,Completed,Policy activated 5 days before
+REQ-011,Elevator booked in advance for moving day,Building Management,Must Have,Elevator reservation confirmation received from building,Completed,Booked 2 weeks in advance
+REQ-012,All items in unit before 8pm on moving day,Building Management,Must Have,Moving company confirms completion before 8pm cutoff,Completed,Move completed by 6:45pm
+REQ-013,Electricity account activated before possession date,Personal,Must Have,Hydro One activation confirmation email received,Completed,Activated 7 days before
+REQ-014,Essential furniture delivered and assembled within 5 days of move-in,Personal,Should Have,Bed frame, desk, chair, and storage assembled by day 5,Completed with issue,Dining table arrived damaged — replacement ordered
+REQ-015,Address updated on all critical accounts within 2 weeks of move,Personal,Could Have,Bank, CRA, OHIP, and driver licence all updated,In Progress,Bank and CRA done — OHIP and licence pending
