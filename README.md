@@ -1,4 +1,4 @@
-# Waterloo to Mississauga — Relocation Project Management
+# Waterloo to Mississauga: Relocation Project Management
 
 I moved from Waterloo to Mississauga in May 2026 after finishing my degree at the University of Waterloo.
 
@@ -16,10 +16,10 @@ So I went back and rebuilt the entire relocation as a properly managed project. 
 |--------|-------|
 | Origin | Waterloo, Ontario |
 | Destination | Mississauga, Ontario |
-| Project duration | 28 days — April 5 to May 3, 2026 |
+| Project duration | 28 days (April 5 to May 3, 2026) |
 | Budget | $4,200 planned   $4,050 actual |
 | Success criteria met | 5 of 6 |
-| Missed criterion | Internet not active on move-in day — activated 4 days late |
+| Missed criterion | Internet not active on move-in day activated 4 days late |
 | Issues that materialised | 3 (internet delay, elevator double-booking, damaged furniture) |
 | Issues that were on the risk register | 3 of 3 |
 
