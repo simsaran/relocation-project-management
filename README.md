@@ -32,12 +32,12 @@ Every issue that happened was already on the risk register. The difference betwe
 | File | What it is |
 |------|-----------|
 | project-charter.pdf | Scope, timeline, budget, success criteria, and stakeholder map |
-| requirements-register.csv | 15 requirements across personal, landlord, and building management — MoSCoW prioritised with acceptance criteria and live status |
-| raid-log.csv | 7 risks, 4 assumptions, 3 issues, 4 dependencies — all with likelihood, impact, owner, and resolution notes |
-| launch-readiness-scorecard.xlsx | RAG status across 16 criteria in 5 workstreams — GREEN 13, AMBER 2, RED 1 |
+| requirements-register.csv | 15 requirements across personal, landlord, and building management; MoSCoW prioritised with acceptance criteria and live status |
+| raid-log.csv | 7 risks, 4 assumptions, 3 issues, 4 dependencies; all with likelihood, impact, owner, and resolution notes |
+| launch-readiness-scorecard.xlsx | RAG status across 16 criteria in 5 workstreams; GREEN 13, AMBER 2, RED 1 |
 | go-no-go-memo.pdf | Conditional go recommendation with two outstanding items and three conditions for proceeding |
-| status-report-week3.pdf | Week 3 status — project on track, all pre-move tasks progressing |
-| status-report-week5.pdf | Week 5 status — move complete, two items outstanding, project closed under budget |
+| status-report-week3.pdf | Week 3 status; project on track, all pre-move tasks progressing |
+| status-report-week5.pdf | Week 5 status; move complete, two items outstanding, project closed under budget |
 
 ---
 
